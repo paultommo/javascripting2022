@@ -25,8 +25,8 @@ const HOW = [
   },
   {
     icon: <TrendingUp size={26} />, tone: 'berry',
-    title: 'More booked leads. Same budget.',
-    text: 'You\'re already paying for the clicks. The goal is to get more bookings from the same budget - not spend more to get there.',
+    title: 'More consultations booked. Same budget.',
+    text: 'You\'re already paying for the clicks. The goal is to get more consultations from the same budget - not spend more to get there.',
   },
 ]
 
@@ -63,7 +63,7 @@ const TrafficFunnel = () => (
     <text x="55" y="42" textAnchor="middle" fill="#111" fontSize="11.5" fontWeight="700" fontFamily="inherit">Traffic</text>
     <text x="55" y="58" textAnchor="middle" fill="rgba(0,0,0,0.55)" fontSize="10" fontFamily="inherit">you pay for</text>
     <rect x="130" y="140" width="70" height="30" rx="6" fill="rgba(0,0,0,0.08)" stroke="#111" strokeWidth="1.5" />
-    <text x="165" y="160" textAnchor="middle" fill="#111" fontSize="11.5" fontWeight="700" fontFamily="inherit">Bookings</text>
+    <text x="165" y="160" textAnchor="middle" fill="#111" fontSize="11.5" fontWeight="700" fontFamily="inherit">Consultations</text>
     <line x1="165" y1="22" x2="165" y2="136" stroke="rgba(0,0,0,0.25)" strokeWidth="1" strokeDasharray="3 3" />
     <text x="165" y="78" textAnchor="middle" fill="#111" fontSize="9.5" fontFamily="inherit">this gap</text>
     <text x="165" y="94" textAnchor="middle" fill="#111" fontSize="9.5" fontFamily="inherit">= revenue</text>
@@ -76,18 +76,18 @@ export default function IndexPage() {
   return (
     <Layout>
       <SeoBasic
-        title="More Booked Leads from Paid Traffic | Paul Tomlinson"
-        description="I help service businesses get more booked leads from their paid ads - without increasing ad spend. Free audit."
+        title="More Consultations Booked from Paid Traffic | Paul Tomlinson"
+        description="I help service businesses get more consultations booked from their paid ads - without increasing ad spend. Free audit."
         url="https://paultommo.com/"
       />
 
       {/* HERO */}
       <Hero
         eyebrow="Paid Traffic · Service Businesses · London"
-        title="More booked leads from your paid traffic"
-        subtitle="Without increasing your ad spend"
+        title="More consultations booked from the same ad spend"
+        subtitle="For private medical clinics"
         testimonial={{ quote: "Thank you again for the website...it is already converting visitors into customers.", attribution: "Luka Ivic, Monokl" }}
-        body="You're already paying for the clicks. I fix the ads and the booking journey so more of them turn into booked appointments - same budget, more leads."
+        body="You're already paying for the clicks. I fix the ads and the booking journey so more of them turn into booked consultations - same budget, more consultations."
         cta="Get a free video audit today"
         ctaHref={CTA_HREF}
         ctaSecondary="See how it works"
@@ -113,7 +113,7 @@ export default function IndexPage() {
               You are already paying for traffic to your website.
             </p>
             <p style={{ fontSize: 'var(--fs-lead)', color: '#fff', opacity: 0.85, marginTop: 'var(--space-5)', marginBottom: 0 }}>
-              A big chunk of traffic doesn't turn into a booked appointment. I fix both sides - the ads and the journey after the click.
+              A big chunk of traffic doesn't turn into a booked consultation. I fix both sides - the ads and the journey after the click.
             </p>
           </div>
           <div style={{ flex: '0 0 auto' }}>
@@ -128,7 +128,7 @@ export default function IndexPage() {
           <SectionHeading
             align="center"
             eyebrow="How it works"
-            title="Fix the ads. Fix the journey. More bookings."
+            title="Fix the ads. Fix the journey. More consultations."
             subtitle="Most agencies do one or the other. I do both - so nothing falls between the cracks."
           />
           <div className="grid-svc grid-svc--3" style={{ marginTop: 'var(--space-8)' }}>

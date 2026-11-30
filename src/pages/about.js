@@ -36,7 +36,7 @@ export default function AboutPage() {
     <Layout>
       <SeoBasic
         title="About Paul Tomlinson"
-        description="I help service businesses get more booked leads from paid traffic without increasing ad spend. Free audit for hair clinics, dental clinics and wellness businesses."
+        description="I help private medical clinics get more consultations booked from paid traffic without increasing ad spend. Free audit for hair transplant, dental implant and aesthetic clinics."
         url="https://paultommo.com/about/"
       />
 
@@ -47,10 +47,10 @@ export default function AboutPage() {
             <h1 className="about-hero__title">More about Paul</h1>
             <h2 className="about-hero__subtitle">The person behind the work</h2>
             <p className="about-hero__lead">
-              I've been building websites for over 15 years. I now spend most of that time fixing one specific problem: service businesses paying for clicks that don't turn into bookings.
+              I've been building websites for over 15 years. I now spend most of that time fixing one specific problem: private medical clinics paying for clicks that don't turn into consultations.
             </p>
             <p className="about-hero__lead">
-              And yes - the 90s vibe is deliberate. I grew up in the decade and love it.
+              And yes - the 90s vibe is deliberate. I grew up in the decade and love everything about it from the films to the music and design.
             </p>
             <div className="about-hero__actions">
               <Button variant="primary" size="lg" href={CTA_HREF} iconRight={<ArrowRight size={16} />}>
@@ -104,13 +104,13 @@ export default function AboutPage() {
             <strong>I have been building websites for over 15 years.</strong> In that time I have worked with businesses of every size - from solo founders to well-known brands - and learned what actually makes the difference between a website that brings in customers and one that just looks good.
           </p>
           <p className="story__p">
-            I now focus on one thing: helping service businesses get more bookings from the ads they are already running. Most businesses on Google or Meta are paying for clicks that often don't turn into booked appointments. The problem is rarely the ads themselves. It is usually what happens after the click - how quickly someone gets a response, how easy it is to book, and whether there is any follow-up for people who weren't ready straight away. That is the part I fix.
+            I now focus on one thing: helping private medical clinics get more consultations from the ads they are already running. Most clinics on Google or Meta are paying for clicks that often don't turn into booked consultations. The problem is rarely the ads themselves. It is usually what happens after the click - how quickly someone gets a response, how easy it is to book, and whether there is any follow-up for people who weren't ready straight away. That is the part I fix.
           </p>
           <p className="story__p">
-            I also once owned a luxury chocolate business stocked in Selfridges. I sold online, ran a subscription service, and learned what makes someone buy - and what makes them leave without saying why. That experience is what I bring to every project: not just making websites look good, but making them turn visitors into booked leads.
+            I also once owned a luxury chocolate business stocked in Selfridges. I sold online, ran a subscription service, and learned what makes someone buy - and what makes them leave without saying why. That experience is what I bring to every project: not just making websites look good, but making them turn visitors into booked consultations.
           </p>
           <p className="story__p">
-            Same ad budget. More bookings.
+            Same ad budget. More consultations.
           </p>
           <StaticImage
             src="../images/cocoahernando-markets.jpeg"
