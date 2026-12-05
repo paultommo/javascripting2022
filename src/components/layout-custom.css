@@ -726,7 +726,11 @@ img { display: block; max-width: 100%; }
   }
   .pt-hero__chip--1, .pt-hero__chip--2 { display: none; }
   .work-single__images { grid-template-columns: repeat(1, 1fr); }
+  .pt-cta__actions { flex-direction: column; align-items: stretch; }
+  .pt-cta__actions .pt-btn { width: 100%; justify-content: center; }
 }
+.pt-funnel-wrap { flex: 0 0 auto; }
+@media (max-width: 860px) { .pt-funnel-wrap { width: 100%; display: flex; justify-content: center; } }
 
 /* ============================================================
    INSIGHTS GRID
