@@ -5,6 +5,7 @@ import { ArrowRight, Flame, TrendingUp, TrendingDown, Users, Clock, Palette, Cod
 import Layout from '../components/layout'
 import SeoBasic from '../components/seo'
 import Hero from '../components/Hero'
+import CaptureSection from '../components/CaptureSection'
 import Button from '../components/ds/Button'
 import SectionHeading from '../components/ds/SectionHeading'
 import ValueProp from '../components/ds/ValueProp'
@@ -220,6 +221,9 @@ export default function WellnessBusinessPage() {
           </div>
         </div>
       </section>
+
+      {/* CAPTURE 24/7 */}
+      <CaptureSection booking="appointment" who="clients" />
 
       {/* CTA */}
       <section className="sec">

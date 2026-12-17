@@ -4,6 +4,7 @@ import { StaticImage } from 'gatsby-plugin-image'
 import { ArrowRight, MousePointerClick, CalendarCheck, TrendingUp, TrendingDown, Bot, ShieldOff, Users, Search, Scissors, Stethoscope, Leaf, Home } from 'lucide-react'
 import Layout from '../components/layout'
 import Hero from '../components/Hero'
+import CaptureSection from '../components/CaptureSection'
 import Button from '../components/ds/Button'
 import SectionHeading from '../components/ds/SectionHeading'
 import ValueProp from '../components/ds/ValueProp'
@@ -179,6 +180,9 @@ export default function IndexPage() {
           </div>
         </div>
       </section>
+
+      {/* CAPTURE 24/7 */}
+      <CaptureSection />
 
       {/* WHY NOW */}
       <section className="sec sec--brand">

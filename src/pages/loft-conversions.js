@@ -4,6 +4,7 @@ import { ArrowRight, MessageCircle, CalendarCheck, Clock, TrendingDown, Reply, F
 import Layout from '../components/layout'
 import SeoBasic from '../components/seo'
 import Hero from '../components/Hero'
+import CaptureSection from '../components/CaptureSection'
 import Button from '../components/ds/Button'
 import SectionHeading from '../components/ds/SectionHeading'
 import ValueProp from '../components/ds/ValueProp'
@@ -196,6 +197,9 @@ export default function LoftConversionsPage() {
           </div>
         </div>
       </section>
+
+      {/* CAPTURE 24/7 */}
+      <CaptureSection booking="survey" who="customers" />
 
       <section className="sec">
         <div className="container container--narrow">

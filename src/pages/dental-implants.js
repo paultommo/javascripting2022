@@ -5,6 +5,7 @@ import { ArrowRight, Users, Clock, MessageCircle, TrendingDown, Reply, FileText,
 import Layout from '../components/layout'
 import SeoBasic from '../components/seo'
 import Hero from '../components/Hero'
+import CaptureSection from '../components/CaptureSection'
 import Button from '../components/ds/Button'
 import SectionHeading from '../components/ds/SectionHeading'
 import ValueProp from '../components/ds/ValueProp'
@@ -295,6 +296,9 @@ export default function DentalImplantsPage() {
           </div>
         </div>
       </section>
+
+      {/* CAPTURE 24/7 */}
+      <CaptureSection booking="consultation" who="patients" />
 
       {/* COMPLIANCE */}
       <section className="sec">
