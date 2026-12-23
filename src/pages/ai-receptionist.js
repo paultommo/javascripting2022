@@ -7,6 +7,7 @@ import Hero from '../components/Hero'
 import Button from '../components/ds/Button'
 import SectionHeading from '../components/ds/SectionHeading'
 import ValueProp from '../components/ds/ValueProp'
+import { ClientStrip, TestimonialsSection } from '../components/TrustSections'
 
 const DEMO_HREF = "#video"
 const VIDEO_ID = "cVasfOoEBwY"
@@ -149,6 +150,8 @@ export default function AiReceptionistPage() {
         </div>
       </section>
 
+      <ClientStrip />
+
       {/* DEMO VIDEO */}
       <section className="sec" id="video">
         <div className="container container--narrow">
@@ -241,6 +244,8 @@ export default function AiReceptionistPage() {
           </ol>
         </div>
       </section>
+
+      <TestimonialsSection />
 
       {/* FAQ */}
       <section className="sec sec--cream">
